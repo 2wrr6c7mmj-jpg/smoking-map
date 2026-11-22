@@ -1,35 +1,35 @@
 {
- "updated": "2026-11-18T15:08:09.957Z",
+ "updated": "2026-11-22T23:43:53.577Z",
  "sources": [
   {
    "id": "koto-station",
-   "city": "江東区",
-   "license": "CC BY 4.0",
-   "page": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131083d0000000061",
-   "count": 3,
    "type": "gov",
    "group": "area",
-   "publisher": "江東区"
+   "city": "江東区",
+   "publisher": "江東区",
+   "license": "CC BY 4.0",
+   "page": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131083d0000000061",
+   "count": 3
   },
   {
    "id": "koto-park",
-   "city": "江東区",
-   "license": "CC BY 4.0",
-   "page": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131083d0000000061",
-   "count": 3,
    "type": "gov",
    "group": "area",
-   "publisher": "江東区"
+   "city": "江東区",
+   "publisher": "江東区",
+   "license": "CC BY 4.0",
+   "page": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131083d0000000061",
+   "count": 3
   },
   {
    "id": "taito",
-   "city": "台東区",
-   "license": "CC BY 4.0",
-   "page": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131067d0000000110",
-   "count": 27,
    "type": "gov",
    "group": "area",
-   "publisher": "台東区"
+   "city": "台東区",
+   "publisher": "台東区",
+   "license": "CC BY 4.0",
+   "page": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131067d0000000110",
+   "count": 27
   }
  ],
  "spots": [
